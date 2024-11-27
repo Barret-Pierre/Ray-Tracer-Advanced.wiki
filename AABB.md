@@ -6,9 +6,7 @@ Tout les axes d'optimisation et de les méthode misent en place ce trouve dans c
 
 ## After bounding box valgrind schema
 
-L'ajout du multithreading n'a pas changé grand chose sur la répartition du temps passé sur chaque méthode mais on peut voir les trois thread se construire au début du programme.
-
-![image](./images/opt_mt.png)
+![image](./images/opt_aabb.png)
 
 ## Optimisation engaged and linked time
 
@@ -17,7 +15,7 @@ L'ajout du multithreading n'a pas changé grand chose sur la répartition du tem
 | Triangles    | 1.521s      | 0.793s   | 1.126s   | 0.279s     |
 | Sphere       | 1.830s      | 1.133s   | 1.868s   | 0.492s     |
 | Galaxy       | 29.759s     | 6.654s   | 35.606s  | 7.850s     |
-| Mesh         | 24.540s     | 9.012s   | 9.433 s  | 9.012s     |
+| Mesh         | 24.540s     | 9.012s   | 9.433 s  | 2.334s     |
 | Monkey       | 340.643s    | 87.349s  | 95.453s  | 27.564s    |
 | All          | 624.273s    | 194.701s | 200.344s | 56.584s    |
 
