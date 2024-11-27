@@ -1,4 +1,4 @@
-Tout les axes d'optimisation et de les méthode misent en place ce trouve dans cette section.
+Tout les axes d'optimisation et les méthode misent en place ce trouve dans cette section.
 
 ## Initial valgrind schema
 
@@ -18,13 +18,13 @@ Utilisation de lengthSquared
 
 ## Optimisation 3
 
-Optimisation de l'intersection d'une sphere
+Optimisation de l'intersection d'une sphere, on se rend compte que la méthode d'intersection d'une sphère à bien baissé en temps passé.
 
 ![image](./images/opt3.png)
 
 ## Optimisation 4
 
-Optimisation du normalize
+Optimisation du normalize, on peut accèpter une légère diminution du temps passé dans la méthode normalize mais rien d'extraordinaire.
 
 ![image](./images/opt4.png)
 
